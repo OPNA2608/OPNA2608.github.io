@@ -51,12 +51,24 @@ nav > ul > li > a:visited {
 nav > ul > li > a:hover {
 }
 
-h1 {
-  text-align: center;
+ul {
+  margin: 0px;
+  padding-left: 12pt;
 }
 
 .container-centered {
-  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.legible-text-block {
+  background-color: #ffffea;
+  width: fit-content;
+  border-color: #aeb1b0;
+  border-style: groove;
+  border-width: 2px;
+  height: fit-content;
+  padding: 4pt;
 }
 
 #banners {

@@ -16,18 +16,17 @@
 
   <body>
     <header>
-      <p>(Work In Progress)</p>
+      <p class="legible-text-block">(Work In Progress)</p>
     </header>
 
 <nix-generate-nav />
 
-    <h1>Cosima Neidahl (OPNA2608)</h1>
+    <h1 class="legible-text-block container-centered">Cosima Neidahl (OPNA2608)</h1>
 
-    <div class="container-centered">
+    <div class="legible-text-block container-centered">
       <img src="assets/gh_pfp.png" alt="GitHub Profile picture" />
-    </div>
-
 <nix-generate-things-list />
+    </div>
 
 <nix-generate-banners />
 
